@@ -1,2 +1,2 @@
 # fuel-tracker-releases
-release version of the fuel tracker app
+debug release version of the fuel tracker app
